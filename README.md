@@ -28,6 +28,4 @@
 - 代码结构清晰，分层明确（Controller/Service/Mapper/Entity）
 - 可直接演示运行，适合作为Java后端实习求职项目
 
-## 📞 联系方式
-- GitHub：https://github.com/suge-eng
-- 邮箱：你的邮箱@xxx.com
+
