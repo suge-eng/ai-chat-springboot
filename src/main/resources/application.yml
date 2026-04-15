@@ -1,0 +1,18 @@
+# Spring配置
+spring:
+  # 数据源配置（连接数据库）
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver  # MySQL驱动类名
+    url: jdbc:mysql://localhost:3306/aiChat?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai  # 数据库连接地址
+    username: root  # 数据库用户名
+    password: 1234  # 数据库密码
+
+# 服务器配置
+server:
+  port: 8080  # 项目启动端口号
+
+# MyBatis-Plus配置
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true  # 开启下划线转驼峰命名（如数据库字段growth_cycle自动转为Java属性growthCycle）
+  mapper-locations: classpath:mapper/*.xml  # 指定Mapper XML文件的位置
